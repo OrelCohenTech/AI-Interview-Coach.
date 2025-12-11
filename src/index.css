@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* וידוא שהרקע הכללי אינו כהה */
+body {
+  background-color: white; /* שינוי זה מבטיח שהרקע הכללי בהיר */
+  font-family: 'Inter', sans-serif;
+}
